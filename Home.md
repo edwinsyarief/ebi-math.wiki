@@ -16,8 +16,6 @@ You can find detailed information on each core component using the links below:
 
 [Transform](Transform)
 
-[Point](Point)
-
 [Random Number Generation](Random-Number-Generation)
 
 ## Key Features
