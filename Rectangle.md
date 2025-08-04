@@ -4,8 +4,8 @@ The `Rectangle` type is designed to simplify operations on 2D rectangular areas.
 
 ## Features
 
-- **Containment & Intersection:** Contains, Intersect
-- **Position and Size:** Position, Size
+- **Containment & Intersection:** `Contains`, `Intersects`
+- **Position and Size:** `Position`, `Size`
 - **Rotated Rectangles:** Functions to handle rectangles that are not axis-aligned.
 - TODO
 
