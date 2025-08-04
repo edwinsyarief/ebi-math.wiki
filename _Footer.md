@@ -1,0 +1,1 @@
+© 2025 _Edwin Syarief_ | ebi-math is licensed under the MIT License. | [Back to Repository](https://github.com/edwinsyarief/ebi-math)
