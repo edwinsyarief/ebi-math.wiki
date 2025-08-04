@@ -32,7 +32,7 @@ func main() {
 
 	// You can also apply this transform to a vector or another object
 	point := ebimath.V(1, 0)
-	transformedPoint := matrix.Apply(point)
+	transformedPoint := point.Apply(matrix)
 	fmt.Printf("Transformed point: %v\n", transformedPoint)
 }
 ```
