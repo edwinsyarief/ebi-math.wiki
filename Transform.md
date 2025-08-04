@@ -6,6 +6,7 @@ The `Transform` component provides a powerful way to manage complex 2D transform
 - **Position, Scale, and Rotation:** Get and set methods for `Position`, `Scale`, and `Rotation`.
 - **Matrix Operations:** `Matrix` and `InvMatrix` to retrieve the transformation matrix and its inverse.
 - **Composition:** Methods for combining transforms, making it easy to create parent-child relationships.
+- TODO.
 
 ## Usage
 
