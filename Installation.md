@@ -1,4 +1,4 @@
-# Installation
+## How to install
 
 To use **ebi-math** in your Go project, you need to install the package using the following command:
 
@@ -8,7 +8,7 @@ go get github.com/edwinsyarief/ebi-math
 
 This command will download the **ebi-math** package and its dependencies and install them in your Go module cache.
 
-## Usage
+## Simple usage
 
 Once installed, you can import the package into your Go files and start using its features:
 
