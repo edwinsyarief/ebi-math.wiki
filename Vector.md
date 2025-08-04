@@ -11,7 +11,7 @@ The Vector type includes methods for a wide range of common vector operations:
 - **Direction & Rotation:** `Rotate`, `Angle`
 - **Dot Product:** `Dot`
 - **Linear Interpolation:** `Lerp`
-- `TODO`.
+- TODO.
 
 ## Usage
 
